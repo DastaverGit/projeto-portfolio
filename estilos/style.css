@@ -241,22 +241,6 @@ article h2 {
   overflow: hidden;
   border-radius: 8px;
 }
-
-#projeto-container .projeto {
-  flex-direction: row-reverse;
-  justify-content: space-between;
-}
-
-#projeto-container .projeto-info {
-  max-width: 80%;
-}
-
-#projeto-container .foto {
-  aspect-ratio: 1/1;
-  max-width: 20%;
-  max-height: 200px;
-}
-
 footer {
   background-color: var(--destaque-inverso);
   color: var(--destaque-inverso);
@@ -275,7 +259,34 @@ footer a:hover{
 }
 
 @media screen and (min-width:768px) {
+  min {
+    grid-template-columns: auto 300px 1fr auto;
+  }
+
+  sectoion#ficha {
+    grid-column: 2 / 3;
+    height: fit-content;
+    position: sticky;
+    top: 65px;
+  }
+  sectio#detalhes {
+    grid-column: 3 / 4;
+  }
   #skil-container {
     grid-template-columns: 1fr 1fr;
   }
+
+  #projeto-container .projeto-info {
+  max-width: 80%;
+}
+
+  #projeto-container .projeto {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+#projeto-container .foto {
+  aspect-ratio: 1/1;
+  max-width: 10%;
+  max-height: 200px;
+}
 }
